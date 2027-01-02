@@ -1,7 +1,4 @@
-/* ========================================
-   MORNING TABLE - CLEAN CSS
-   HTML + CSS only (no JavaScript required)
-   ======================================== */
+
 
 /* 1. General settings */
 * {
@@ -768,14 +765,10 @@ video {
         padding-top: 155px;
     }
 }
-
-/* Touch screens: show product details without hover */
-@media (hover: none) {
-
-    .product-overlay {
+@media (max-width: 768px) {
+    .product-image:active .product-overlay {
         opacity: 1;
         visibility: visible;
-        transform: none;
+        transform: translateY(0);
     }
 }
-

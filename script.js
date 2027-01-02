@@ -1,4 +1,3 @@
-
 /* =================================
    1. NAVBAR ACTIVE SECTION
 ================================= */
@@ -72,13 +71,13 @@ const revealStyle = document.createElement("style");
 revealStyle.textContent = `
     .reveal {
         opacity: 0 !important;
-        transform: translateY(60px) !important;
-        transition: opacity 1s ease, transform 1s ease !important;
+        translate: 0 60px;
+        transition: opacity 1s ease, translate 1s ease !important;
     }
 
     .reveal.show {
         opacity: 1 !important;
-        transform: translateY(0) !important;
+        translate: 0 0;
     }
 `;
 
